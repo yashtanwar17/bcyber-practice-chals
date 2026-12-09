@@ -5,4 +5,4 @@ will be hosting diff challenges zip here later for blog
 
 [+] added properties-of-xor (crypto)
 
-[+] added rsa/intro-to-rsa (crypto)
+[+] added rsa (crypto)
