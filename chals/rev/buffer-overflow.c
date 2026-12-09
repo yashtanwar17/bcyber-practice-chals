@@ -13,7 +13,7 @@ int main(void) {
     scanf("%s", user.username);
 
     if (user.is_admin != 0) {
-        printf("Access granted! Flag: blog{und3rst4nd1ng_buff3r_0v3rfl0w}\n");
+        printf("Access granted! Flag: bl0g{????}\n");
     } else {
         printf("Access denied.\n");
     }
