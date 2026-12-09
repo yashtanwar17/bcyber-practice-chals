@@ -1,5 +1,5 @@
 # bcyber-practice-chals
-will be hosting diff challenges zip here later for blog
+will be hosting diff challenges zip here later for [blog](https://iitbcyber.blogspot.com/) /3
 
 [+] added buffer-overflow (rev)
 
