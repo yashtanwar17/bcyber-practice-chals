@@ -6,3 +6,5 @@ will be hosting diff challenges here for [blog](https://iitbcyber.blogspot.com/)
 [+] added properties-of-xor (crypto)
 
 [+] added rsa (crypto)
+
+[+] added steganography (forensics)
